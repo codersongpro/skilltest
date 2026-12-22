@@ -1,0 +1,6 @@
+interface:
+  display_name: "스킬테스트"
+  short_description: "스킬을 설치 없이 직접 테스트하고 관찰한 근거로 검토합니다."
+  default_prompt: "스킬테스트"
+policy:
+  allow_implicit_invocation: true

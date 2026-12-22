@@ -22,7 +22,7 @@ Claude 설정에서 **Capabilities → Code execution and file creation**을 켭
 ### Windows Gemini 앱과 Gem
 
 1. [Gem 지침 Markdown](downloads/gemini-gem.md)을 열고 전체 내용을 복사합니다.
-2. Windows 앱에서 바로 쓰려면 새 대화의 첫 메시지에 지침을 붙여넣고, 다음 메시지에 `@스킬테스트`를 보냅니다.
+2. Windows 앱에서 바로 쓰려면 새 대화의 첫 메시지에 지침을 붙여넣고, 다음 메시지에 `스킬테스트`를 보냅니다.
 3. 매번 붙여넣는 대신 [Gemini 웹](https://gemini.google.com/)의 **Gems → New Gem**에서 이름을 **스킬테스트**로 정합니다. 지침 칸에 복사한 내용을 넣고 저장한 뒤 Gem을 엽니다. Windows 앱에서 Gems가 제공되는 경우 앱의 Gem 목록에서 열 수 있습니다. [Gem 만들기 도움말](https://support.google.com/gemini/answer/15235603?hl=ko)
 
 Drive ZIP이 링크로 열리지 않으면 채팅에 파일을 첨부하세요. Gemini의 ZIP 제한을 넘는 경우에는 압축을 풀어 `SKILL.md`, 안내문, 검토에 필요한 참조 파일을 첨부합니다. [Gemini 파일 첨부 도움말](https://support.google.com/gemini/answer/14903178?hl=ko)
@@ -46,18 +46,24 @@ gemini skills install https://github.com/codersongpro/skilltest.git --path skill
 
 ## 2. 검토 시작
 
-스킬이 설치된 대화에서 아래처럼 메시지를 보냅니다.
+**Codex, Claude, Gemini 모두 `스킬테스트`를 일반 채팅 메시지로 전송하면 검토를 시작합니다.** 설치 환경이나 사용 중인 Gem을 확인한 뒤 아래 순서로 호출하세요.
+
+| 환경 | 호출 방법 |
+| --- | --- |
+| Codex | 스킬이 설치된 프로젝트의 새 대화에서 `스킬테스트`를 보냅니다. 스킬 선택으로 직접 시작하려면 `$skill-monitor`를 사용합니다. |
+| Claude 앱·Claude Code | 설치한 모니터링 스킬을 켠 상태에서 새 대화에 `스킬테스트`를 보냅니다. Claude Code에서는 `/skill-monitor:skill-monitor`로 직접 실행할 수도 있습니다. |
+| Gemini 앱·Gemini CLI | 앱에서는 **스킬테스트** Gem을 열거나 Gem 지침을 붙여넣은 대화에서 `스킬테스트`를 보냅니다. CLI에서는 스킬을 설치한 대화에 같은 메시지를 보냅니다. |
+
+기존에 설치했다면 최신 ZIP으로 업데이트하거나 최신 Gem 지침을 저장한 뒤 새 대화에서 사용하세요. 검토 스킬 링크를 알고 있으면 호출어와 함께 보낼 수 있습니다.
 
 ```text
-@스킬테스트
-대상 링크: <GitHub의 스킬 폴더 또는 Google Drive ZIP 공유 링크>
+스킬테스트
+검토 스킬 링크: <GitHub의 스킬 폴더 또는 Google Drive ZIP 공유 링크>
 스킬 소개 설명: <소개 원문 또는 생략>
 참고 시트: <제출 목록 Google Sheets 링크, 선택>
 ```
 
-호출어만 보내도 대상 링크를 먼저 물어봅니다. 설명을 생략하면 `SKILL.md`와 함께 제공된 자료를 기준으로 검토합니다. 참고 시트가 있으면 대상 링크가 일치하는 행의 설명을 읽습니다. 비공개 링크를 읽지 못하면 권한이 있는 요원이 ZIP을 채팅에 첨부할 수 있습니다.
-
-`@스킬테스트`는 대화에서 사용하는 호출 문구입니다. 입력창에서 `@`가 파일 선택으로 처리되면 “스킬 모니터링을 사용해 줘”라고 적거나 플랫폼의 스킬 선택 기능을 이용하세요. Codex에서는 `$skill-monitor`, Claude Code 플러그인에서는 `/skill-monitor:skill-monitor`도 사용할 수 있습니다.
+호출어만 보내면 검토 스킬 링크를 먼저 물어봅니다. 설명을 생략하면 `SKILL.md`와 함께 제공된 자료를 기준으로 검토합니다. 참고 시트가 있으면 검토 스킬 링크가 일치하는 행의 설명을 읽습니다. 비공개 링크를 읽지 못하면 권한이 있는 요원이 ZIP을 채팅에 첨부할 수 있습니다.
 
 ## 3. AI 평가를 참고한 뒤 직접 테스트
 

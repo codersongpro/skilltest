@@ -9,17 +9,17 @@
 [`skill-monitor.zip` 다운로드](https://github.com/codersongpro/skilltest/raw/refs/heads/main/downloads/skill-monitor.zip)
 
 - **ChatGPT**에서 스킬 업로드 기능을 사용할 수 있다면 ZIP을 스킬 관리 화면에 업로드합니다. [ChatGPT 스킬 도움말](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
-- **Codex**에서는 ZIP을 풀어 `skill-monitor/` 폴더를 프로젝트의 `.agents/skills/` 또는 사용자의 `~/.agents/skills/` 아래에 둡니다. 대화에서 `$skill-monitor`를 호출합니다. [Codex 스킬 문서](https://developers.openai.com/codex/skills)
+- **Codex**에서는 ZIP을 풀어 `skill-monitor/` 폴더를 프로젝트의 `.agents/skills/` 또는 사용자의 `~/.agents/skills/` 아래에 둡니다. [Codex 스킬 문서](https://developers.openai.com/codex/skills)
 - **Windows Claude 앱**은 설치 ZIP을 등록합니다. **Windows Gemini 앱**은 [Gem 지침 Markdown](downloads/gemini-gem.md)을 대화에 붙여넣거나 Gemini 웹에서 Gem으로 저장합니다. [앱별 안내](USAGE.md#1-설치)
 - **Claude Code·Gemini CLI**에서는 이 GitHub 저장소를 설치 원본으로 사용합니다. [플랫폼별 설치 명령](USAGE.md#1-설치)
 
 ## 검토 시작
 
-모니터링 스킬을 선택한 뒤 대상이 있는 저장소나 공유 링크를 보냅니다. 스킬이 들어 있는 GitHub 폴더나 `SKILL.md` 링크, Google Drive에서 공유한 ZIP 파일 링크를 사용할 수 있습니다. 소개 설명은 요청을 받은 뒤 보내거나 링크와 함께 제출합니다.
+**Codex, Claude, Gemini 공통 호출어는 `스킬테스트`**입니다. 스킬을 설치하거나 Gem을 연 뒤 입력창에 `스킬테스트`를 적고 전송하세요. 검토 스킬 링크는 요청을 받은 뒤 보내거나 아래처럼 호출어와 함께 보낼 수 있습니다.
 
 ```text
-@스킬테스트
-대상 링크: <GitHub 스킬 폴더 또는 Google Drive ZIP 공유 링크>
+스킬테스트
+검토 스킬 링크: <GitHub 스킬 폴더 또는 Google Drive ZIP 공유 링크>
 스킬 소개 설명: <스킬 설명 원문 또는 생략>
 ```
 
