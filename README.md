@@ -4,7 +4,7 @@
 
 ## 설치
 
-[`skill-monitor.zip` 다운로드](https://github.com/codersongpro/skilltest/releases/latest/download/skill-monitor.zip)
+[`skill-monitor.zip` 다운로드](https://github.com/codersongpro/skilltest/raw/refs/heads/main/downloads/skill-monitor.zip)
 
 - **ChatGPT**에서 스킬 업로드 기능을 사용할 수 있다면 ZIP을 스킬 관리 화면에 업로드합니다. [ChatGPT 스킬 도움말](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
 - **Codex**에서는 ZIP을 풀어 `skill-monitor/` 폴더를 프로젝트의 `.agents/skills/` 또는 사용자의 `~/.agents/skills/` 아래에 둡니다. 대화에서 `$skill-monitor`를 호출합니다. [Codex 스킬 문서](https://developers.openai.com/codex/skills)
