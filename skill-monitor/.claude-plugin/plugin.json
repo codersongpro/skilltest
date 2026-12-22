@@ -1,0 +1,8 @@
+{
+  "name": "skill-monitor",
+  "description": "@스킬테스트로 대상 스킬을 검토하고 직접 사용해 봅니다.",
+  "version": "1.1.0",
+  "author": { "name": "codersongpro" },
+  "repository": "https://github.com/codersongpro/skilltest",
+  "skills": ["."]
+}

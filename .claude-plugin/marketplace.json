@@ -1,0 +1,14 @@
+{
+  "name": "skilltest",
+  "description": "제출 스킬을 직접 테스트하는 모니터링 도구",
+  "owner": {
+    "name": "codersongpro"
+  },
+  "plugins": [
+    {
+      "name": "skill-monitor",
+      "source": "./skill-monitor",
+      "description": "GitHub 또는 Google Drive에서 스킬을 가져와 설치 없이 검토합니다."
+    }
+  ]
+}
